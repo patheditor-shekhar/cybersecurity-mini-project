@@ -1,0 +1,22 @@
+# Nmap 7.80 scan initiated Tue Dec 29 17:10:35 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" --script smb-vuln* -p 139,445 -oN D:\\CyberLab\\miniproject\\smb_vuln.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.00s latency).
+
+PORT    STATE SERVICE
+139/tcp open  netbios-ssn
+|_smb-vuln-webexec: ERROR: Script execution failed (use -d to debug)
+445/tcp open  microsoft-ds
+|_smb-vuln-webexec: ERROR: Script execution failed (use -d to debug)
+MAC Address: 08:00:27:53:4E:32 (Oracle VirtualBox virtual NIC)
+
+Host script results:
+|_smb-vuln-cve-2017-7494: ERROR: Script execution failed (use -d to debug)
+|_smb-vuln-ms06-025: ERROR: Script execution failed (use -d to debug)
+|_smb-vuln-ms07-029: ERROR: Script execution failed (use -d to debug)
+|_smb-vuln-ms08-067: ERROR: Script execution failed (use -d to debug)
+|_smb-vuln-ms10-054: false
+|_smb-vuln-ms10-061: false
+|_smb-vuln-ms17-010: ERROR: Script execution failed (use -d to debug)
+|_smb-vuln-regsvc-dos: ERROR: Script execution failed (use -d to debug)
+
+# Nmap done at Tue Dec 29 17:10:41 2026 -- 1 IP address (1 host up) scanned in 7.32 seconds

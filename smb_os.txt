@@ -1,0 +1,12 @@
+# Nmap 7.80 scan initiated Tue Dec 29 17:10:32 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" --script smb-os-discovery -p 445 -oN D:\\CyberLab\\miniproject\\smb_os.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0010s latency).
+
+PORT    STATE SERVICE
+445/tcp open  microsoft-ds
+MAC Address: 08:00:27:53:4E:32 (Oracle VirtualBox virtual NIC)
+
+Host script results:
+|_smb-os-discovery: ERROR: Script execution failed (use -d to debug)
+
+# Nmap done at Tue Dec 29 17:10:34 2026 -- 1 IP address (1 host up) scanned in 2.82 seconds

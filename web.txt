@@ -1,0 +1,28 @@
+# Nmap 7.80 scan initiated Tue Dec 29 17:13:56 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" --script http-enum,http-headers,http-title,http-methods -p 80 -oN D:\\CyberLab\\miniproject\\web.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0010s latency).
+
+PORT   STATE SERVICE
+80/tcp open  http
+| http-enum: 
+|   /tikiwiki/: Tikiwiki
+|   /test/: Test page
+|   /phpinfo.php: Possible information file
+|   /phpMyAdmin/: phpMyAdmin
+|   /doc/: Potentially interesting directory w/ listing on 'apache/2.2.8 (ubuntu) dav/2'
+|   /icons/: Potentially interesting folder w/ directory listing
+|_  /index/: Potentially interesting folder
+| http-headers: 
+|   Date: Tue, 29 Dec 2026 11:43:57 GMT
+|   Server: Apache/2.2.8 (Ubuntu) DAV/2
+|   X-Powered-By: PHP/5.2.4-2ubuntu5.10
+|   Connection: close
+|   Content-Type: text/html
+|   
+|_  (Request type: HEAD)
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+|_http-title: Metasploitable2 - Linux
+MAC Address: 08:00:27:53:4E:32 (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Tue Dec 29 17:14:03 2026 -- 1 IP address (1 host up) scanned in 7.22 seconds

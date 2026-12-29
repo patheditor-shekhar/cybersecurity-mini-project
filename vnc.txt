@@ -1,0 +1,17 @@
+# Nmap 7.80 scan initiated Tue Dec 29 17:13:29 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" --script vnc-* -p 5900 -oN D:\\CyberLab\\miniproject\\vnc.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.00013s latency).
+
+PORT     STATE SERVICE
+5900/tcp open  vnc
+| vnc-brute: 
+|   Accounts: No valid accounts found
+|   Statistics: Performed 15 guesses in 1 seconds, average tps: 15.0
+|_  ERROR: Too many authentication failures
+| vnc-info: 
+|   Protocol version: 3.3
+|   Security types: 
+|_    VNC Authentication (2)
+MAC Address: 08:00:27:53:4E:32 (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Tue Dec 29 17:13:31 2026 -- 1 IP address (1 host up) scanned in 2.23 seconds

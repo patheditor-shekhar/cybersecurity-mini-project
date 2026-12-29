@@ -1,0 +1,10 @@
+# Nmap 7.80 scan initiated Tue Dec 29 17:10:23 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" --script ftp-anon -p 21 -oN D:\\CyberLab\\miniproject\\ftp_anon.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.00025s latency).
+
+PORT   STATE SERVICE
+21/tcp open  ftp
+|_ftp-anon: Anonymous FTP login allowed (FTP code 230)
+MAC Address: 08:00:27:53:4E:32 (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Tue Dec 29 17:10:25 2026 -- 1 IP address (1 host up) scanned in 3.37 seconds

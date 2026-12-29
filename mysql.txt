@@ -1,0 +1,31 @@
+# Nmap 7.80 scan initiated Tue Dec 29 17:10:58 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" --script mysql-* -p 3306 -oN D:\\CyberLab\\miniproject\\mysql.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0027s latency).
+
+PORT     STATE SERVICE
+3306/tcp open  mysql
+| mysql-brute: 
+|   Accounts: 
+|     root:<empty> - Valid credentials
+|     guest:<empty> - Valid credentials
+|_  Statistics: Performed 40013 guesses in 148 seconds, average tps: 263.3
+|_mysql-databases: ERROR: Script execution failed (use -d to debug)
+|_mysql-dump-hashes: ERROR: Script execution failed (use -d to debug)
+| mysql-empty-password: 
+|_  root account has empty password
+| mysql-enum: 
+|   Accounts: No valid accounts found
+|_  Statistics: Performed 10 guesses in 1 seconds, average tps: 10.0
+| mysql-info: 
+|   Protocol: 10
+|   Version: 5.0.51a-3ubuntu5
+|   Thread ID: 11
+|   Capabilities flags: 43564
+|   Some Capabilities: Support41Auth, SwitchToSSLAfterHandshake, Speaks41ProtocolNew, LongColumnFlag, SupportsTransactions, ConnectWithDatabase, SupportsCompression
+|   Status: Autocommit
+|_  Salt: X0$dL.B?WxudvC*InqjC
+|_mysql-users: ERROR: Script execution failed (use -d to debug)
+|_mysql-variables: ERROR: Script execution failed (use -d to debug)
+MAC Address: 08:00:27:53:4E:32 (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Tue Dec 29 17:13:28 2026 -- 1 IP address (1 host up) scanned in 150.64 seconds
